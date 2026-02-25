@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Escolhas de pratos - Switch Case</title>
+</head>
+<body>
+   <h1>Escolha seu Prato:</h1>
+   <button onclick="escolhaPratos()">Escolha seu prato</button>
+   <div id="escolha"></div>
+
+   <script>
+       let pratos = prompt("Digite o prato de sua preferência").toUpperCase();
+       let nome = prompt("Digite seu nome:");
+
+            switch(pratos){
+                case "PIZZA":
+                  document.write("Está pronto em 30 min");
+                break;
+                case "HAMBURGUER":
+                  document.write("Estará pronto em 20 min");
+                break;
+                case "SUSHI":
+                  document.write("Estará pronto em 40 min");
+                break;
+                case "SALADA":
+                  document.write("Estará pronto em 15 min");
+                break;
+                default:
+                  document.write("Não EXISTE essa opção")  
+                 
+            
+       }    
+     </script>
+</body>
+</html>
